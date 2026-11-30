@@ -50,7 +50,7 @@
   </header>
   <main>
     <section id="zh" lang="zh-Hant">
-      <p class="lead">台股現股與 ETF 的當沖試算。輸入買進價和張數，看漲幾檔開始獲利；也可以從券商對帳單反推手續費折數，或在「盤後」分頁查市場摘要與個股盤後資料。</p>
+      <p class="lead">台股現股、ETF 與臺指期貨的當沖試算。輸入買進價和張數，或期貨的進場點數和口數，看漲幾檔（幾點）開始獲利；也可以從券商對帳單反推手續費折數，或在「盤後」分頁查市場摘要、台指期與個股盤後資料。</p>
       <h2>操作說明</h2>
       <h3>1. 選折數</h3>
       <p>第一次開啟時選一個常用折數。選完就進入試算。之後可從試算頁右上角的折數膠囊更改。</p>
@@ -60,9 +60,10 @@
       </figure>
       <h3>2. 試算</h3>
       <p>選股票或 ETF、多方或空方，輸入買進價和張數，按計算。結果寫出漲或跌幾檔開始獲利，表格列出每一檔的價格和損益。</p>
+      <p>期貨：在上方切到「期貨」，選大台、小台或微台，輸入進場點數和口數。結果寫出漲或跌幾點開始獲利，以及每一點的損益。每口單邊手續費在「設定 → 期貨手續費」輸入，期交稅依臺灣期貨交易所規定計算。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="store/zh-02-calculator.jpg" width="402" height="874" alt="股票和 ETF 當沖">
+          <img src="store/zh-02-calculator.jpg" width="402" height="874" alt="股票、ETF、期貨當沖">
           <figcaption>輸入買進價和張數。</figcaption>
         </figure>
         <figure class="manual-shot">
@@ -70,6 +71,10 @@
           <figcaption>漲幾檔開始獲利，以及每一檔損益。</figcaption>
         </figure>
       </div>
+      <figure class="manual-shot">
+        <img src="store/zh-07-futures.jpg" width="402" height="874" alt="台指期當沖試算">
+        <figcaption>大台、小台、微台，看漲幾點獲利。</figcaption>
+      </figure>
       <h3>3. 從對帳單反推</h3>
       <p>打開反推，點券商。單邊明細抄價金和手續費；買賣彙總再抄買進價金和手續費合計。不要填持有成本或損益。對到好幾個折數時，可以再加一筆交易確認。算出來可設成你的折數。</p>
       <figure class="manual-shot">
@@ -78,21 +83,22 @@
       </figure>
       <h3>4. 看盤後資料</h3>
       <p>打開「盤後」分頁。上方的市場摘要列出加權指數、櫃買指數的漲跌、漲跌幅與成交金額，兩個市場各自標示資料日。處置股、暫停先賣後買預告預設收合，點標題展開。</p>
+      <p>市場摘要下方是台指期近月收盤與漲跌、三大法人台指期未平倉淨額與增減、臺指選擇權 P/C 比。按「以近月收盤開始試算」，選大台、小台或微台，近月收盤點數會帶入期貨試算。</p>
       <p>輸入股票代號或名稱，可看開盤參考價、漲跌停、當沖資格、處置與注意股、除權息預告，以及盤後成交（開高低收、成交量、成交金額）。按「以參考價開始試算」，直接帶入試算頁。</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="store/zh-05-market-summary.jpg" width="402" height="874" alt="盤後市場摘要">
-          <figcaption>加權、櫃買指數與處置股清單。</figcaption>
+          <img src="store/zh-05-market-summary.jpg" width="402" height="874" alt="大盤與台指期盤後">
+          <figcaption>加權、櫃買指數與台指期近月。</figcaption>
         </figure>
         <figure class="manual-shot">
           <img src="store/zh-06-symbol-info.jpg" width="402" height="874" alt="個股盤後資料">
           <figcaption>個股參考價、漲跌停與盤後成交。</figcaption>
         </figure>
       </div>
-      <p>資料來自臺灣證券交易所、證券櫃檯買賣中心的盤後公開資料，每個交易日更新一次，僅供參考，請以交易所公告為準。資料來源與授權條款列在「設定 → 資料來源與授權」。</p>
+      <p>資料來自臺灣證券交易所、證券櫃檯買賣中心、臺灣期貨交易所的盤後公開資料，每個交易日更新一次，僅供參考，請以交易所公告為準。資料來源與授權條款列在「設定 → 資料來源與授權」。</p>
     </section>
     <section id="en" lang="en" hidden>
-      <p class="lead">A day-trade calculator for Taiwan stocks and ETFs. Enter a buy price and lot size to see how many ticks until you profit, reverse your fee discount from a broker statement, or check the market summary and stock data on the After Hours tab.</p>
+      <p class="lead">A day-trade calculator for Taiwan stocks, ETFs, and TAIEX futures. Enter a buy price and lot size, or futures entry points and contracts, to see how many ticks (points) until you profit, reverse your fee discount from a broker statement, or check the market summary, TAIEX futures, and stock data on the After Hours tab.</p>
       <h2>How to use it</h2>
       <h3>1. Pick a discount</h3>
       <p>The first time you open the app, pick a commission discount. You then land on the calculator. Change it later from the capsule at the top right.</p>
@@ -102,9 +108,10 @@
       </figure>
       <h3>2. Calculate</h3>
       <p>Choose Stock or ETF, Long or Short, enter the buy price and lot size, then Calculate. The result shows how many ticks until you profit, and P/L at each price.</p>
+      <p>Futures: switch to Futures at the top, choose Large (TX), Mini (MTX), or Micro (TMF), and enter the entry points and contracts. The result shows how many points until you profit and the P/L at each point. Enter your per-contract, per-side fee in Settings &gt; Futures Fees; futures transaction tax follows TAIFEX rules.</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="store/en-02-calculator.jpg" width="402" height="874" alt="Stocks and ETFs">
+          <img src="store/en-02-calculator.jpg" width="402" height="874" alt="Stocks, ETFs, and futures">
           <figcaption>Enter a price and lot size.</figcaption>
         </figure>
         <figure class="manual-shot">
@@ -112,6 +119,10 @@
           <figcaption>How many ticks until you profit.</figcaption>
         </figure>
       </div>
+      <figure class="manual-shot">
+        <img src="store/en-07-futures.jpg" width="402" height="874" alt="TAIEX futures day trades">
+        <figcaption>Large, Mini, and Micro contracts.</figcaption>
+      </figure>
       <h3>3. Reverse a statement</h3>
       <p>Open Reverse and tap your broker. For a single-side statement, copy proceeds and commission. For a combined statement, also copy buy proceeds and the combined commission. Skip cost basis and P/L. If several discounts match, add another trade to confirm. You can save the result as your discount.</p>
       <figure class="manual-shot">
@@ -120,18 +131,19 @@
       </figure>
       <h3>4. After-hours data</h3>
       <p>Open the After Hours tab. The market summary at the top shows TAIEX and TPEx Index change, percentage, and turnover, each with its own data date. Disposition stocks and upcoming sell-first suspensions start collapsed; tap a title to expand it.</p>
+      <p>Below the market summary are the TAIEX futures near-month close and change, institutional net open interest and its change, and the TAIEX options put/call ratio. Tap “Calculate from Near-Month Close” and choose Large, Mini, or Micro to start a futures calculation with the near-month close.</p>
       <p>Search by symbol or name to see the opening reference price, price limits, day-trading eligibility, disposition and attention notices, upcoming ex-rights and ex-dividend dates, and the day's open, high, low, close, volume, and turnover. Tap “Calculate from Reference Price” to start a calculation with that price.</p>
       <div class="manual-shots-row">
         <figure class="manual-shot">
-          <img src="store/en-05-market-summary.jpg" width="402" height="874" alt="After-hours market summary">
-          <figcaption>TAIEX, TPEx Index, and disposition stocks.</figcaption>
+          <img src="store/en-05-market-summary.jpg" width="402" height="874" alt="The market after the close">
+          <figcaption>TAIEX, TPEx Index, and TAIEX futures.</figcaption>
         </figure>
         <figure class="manual-shot">
           <img src="store/en-06-symbol-info.jpg" width="402" height="874" alt="After-hours stock data">
           <figcaption>Reference price, price limits, and daily trading.</figcaption>
         </figure>
       </div>
-      <p>Data comes from after-hours public data from the Taiwan Stock Exchange and the Taipei Exchange, updated once every trading day. It is for reference only; exchange announcements prevail. Sources and license terms are listed in Settings &gt; Data Sources &amp; License.</p>
+      <p>Data comes from after-hours public data from the Taiwan Stock Exchange, the Taipei Exchange, and the Taiwan Futures Exchange, updated once every trading day. It is for reference only; exchange announcements prevail. Sources and license terms are listed in Settings &gt; Data Sources &amp; License.</p>
     </section>
     <footer>
       <p id="footer-zh">本頁為當沖計算機的介紹與操作說明。問題請寫到 <a href="mailto:mikru168@gmail.com">mikru168@gmail.com</a>，或看<a href="support.html">支援</a>與<a href="privacy.html">隱私權</a>。</p>
