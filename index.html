@@ -4,6 +4,23 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>當沖計算機</title>
+  <meta name="description" content="台股現股、ETF 與台指期貨的當沖試算。輸入進場價，看漲幾檔才夠付手續費和稅，每一檔的損益一次列出。試算結果僅供參考。">
+  <meta name="apple-itunes-app" content="app-id=6825454303">
+  <meta property="og:type" content="website">
+  <meta property="og:site_name" content="當沖計算機">
+  <meta property="og:locale" content="zh_TW">
+  <meta property="og:url" content="https://frank-apps.github.io/twdaytrade-website/">
+  <meta property="og:title" content="當沖計算機 TW Day Trade Calc">
+  <meta property="og:description" content="台股現股、ETF 與台指期貨的當沖試算。輸入進場價，看漲幾檔才夠付手續費和稅，每一檔的損益一次列出。試算結果僅供參考。">
+  <meta property="og:image" content="https://frank-apps.github.io/twdaytrade-website/og/og-image-v1.png">
+  <meta property="og:image:type" content="image/png">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="當沖計算機：股票、ETF、台指期當沖試算">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="twitter:title" content="當沖計算機 TW Day Trade Calc">
+  <meta name="twitter:description" content="台股現股、ETF 與台指期貨的當沖試算。輸入進場價，看漲幾檔才夠付手續費和稅，每一檔的損益一次列出。試算結果僅供參考。">
+  <meta name="twitter:image" content="https://frank-apps.github.io/twdaytrade-website/og/og-image-v1.png">
   <style>
     :root { --bg: #000; --text: #fff; --muted: rgba(255,255,255,0.6); --card: rgba(255,255,255,0.08); --separator: rgba(255,255,255,0.15); --accent: #D70015; --radius: 999px; }
     * { box-sizing: border-box; }
@@ -32,6 +49,9 @@
     @media (max-width: 540px) { .manual-shots-row { grid-template-columns: minmax(0, 260px); } }
     figure.manual-shot img { display: block; width: 100%; height: auto; border-radius: 20px; background: var(--card); }
     figure.manual-shot figcaption { margin-top: 0.5rem; font-size: 0.85rem; color: var(--muted); line-height: 1.45; }
+    .store-link { display: inline-block; margin: 0.5rem 0 1rem; border-radius: 9px; }
+    .store-link img { display: block; height: 52px; width: auto; }
+    .store-link:focus-visible { outline: 2px solid var(--text); outline-offset: 4px; }
     footer { margin-top: 2.5rem; padding-top: 1rem; border-top: 1px solid var(--separator); font-size: 0.85rem; color: var(--muted); }
     footer p { color: var(--muted); }
   </style>
@@ -51,6 +71,7 @@
   <main>
     <section id="zh" lang="zh-Hant">
       <p class="lead">台股現股、ETF 與臺指期貨的當沖試算。輸入買進價和張數，或期貨的進場點數和口數，看漲幾檔（幾點）開始獲利；也可以從券商對帳單反推手續費折數，或在「盤後」分頁查市場摘要、台指期與個股盤後資料。</p>
+      <a class="store-link" href="https://apps.apple.com/tw/app/id6825454303"><img src="badges/app-store-zh-tw.svg" width="142" height="52" alt="在 App Store 下載當沖計算機"></a>
       <h2>操作說明</h2>
       <h3>1. 選折數</h3>
       <p>第一次開啟時選一個常用折數。選完就進入試算。之後可從試算頁右上角的折數膠囊更改。</p>
@@ -100,9 +121,11 @@
         </figure>
       </div>
       <p>資料來自臺灣證券交易所、證券櫃檯買賣中心、臺灣期貨交易所的盤後公開資料，每個交易日更新一次，僅供參考，請以交易所公告為準。資料來源與授權條款列在「設定 → 資料來源與授權」。</p>
+      <a class="store-link" href="https://apps.apple.com/tw/app/id6825454303"><img src="badges/app-store-zh-tw.svg" width="142" height="52" alt="在 App Store 下載當沖計算機"></a>
     </section>
     <section id="en" lang="en" hidden>
       <p class="lead">A day-trade calculator for Taiwan stocks, ETFs, and TAIEX futures. Enter a buy price and lot size, or futures entry points and contracts, to see how many ticks (points) until you profit, reverse your fee discount from a broker statement, or check the market summary, TAIEX futures, and stock data on the After Hours tab.</p>
+      <a class="store-link" href="https://apps.apple.com/app/id6825454303"><img src="badges/app-store-en-us.svg" width="156" height="52" alt="Download TW Day Trade Calc on the App Store"></a>
       <h2>How to use it</h2>
       <h3>1. Pick a discount</h3>
       <p>The first time you open the app, pick a commission discount. You then land on the calculator. Change it later from the capsule at the top right.</p>
@@ -152,6 +175,7 @@
         </figure>
       </div>
       <p>Data comes from after-hours public data from the Taiwan Stock Exchange, the Taipei Exchange, and the Taiwan Futures Exchange, updated once every trading day. It is for reference only; exchange announcements prevail. Sources and license terms are listed in Settings &gt; Data Sources &amp; License.</p>
+      <a class="store-link" href="https://apps.apple.com/app/id6825454303"><img src="badges/app-store-en-us.svg" width="156" height="52" alt="Download TW Day Trade Calc on the App Store"></a>
     </section>
     <footer>
       <p id="footer-zh">本頁為當沖計算機的介紹與操作說明。問題請寫到 <a href="mailto:mikru168@gmail.com">mikru168@gmail.com</a>，或看<a href="support.html">支援</a>與<a href="privacy.html">隱私權</a>。</p>
